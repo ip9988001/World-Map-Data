@@ -15,7 +15,7 @@
 
 **来源**：GeoNames Postal Codes · US — <https://download.geonames.org/export/zip/US.zip>
 许可 **CC BY 4.0**，署名 **GeoNames**（<https://www.geonames.org/>）。
-生成时间：2026-11-01 11:03:38（UTC 由运行环境决定）
+生成时间：2026-12-01 22:16:35（UTC 由运行环境决定）
 原始表行数：0｜聚合后邮编：0｜涉及州：0
 `zip_city.tsv` sha256 前 16 位：`0b2d8e4336ae6e18`
 
