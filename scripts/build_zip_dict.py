@@ -28,6 +28,7 @@ import json
 import os
 import re
 import shutil
+import sys
 import tempfile
 import time
 import urllib.request
@@ -38,6 +39,33 @@ URL = "https://download.geonames.org/export/zip/US.zip"
 OUT_TSV = "dict/zip_city.tsv"
 OUT_README = "dict/README.md"
 UA = "WorldMapData-address-factory/1.0 (+data pipeline; contact: repo owner)"
+
+# 行数只增不减的硬下限。口径：2026-10-12 版（commit c2e3c5e）zip_city.tsv 有 41,488
+# 数据行；2026-11-01 的月度刷新（commit 60d0a73）在上游拉空时把它写成 0 行。
+# 41,489 = 41,488 + 1，低于这个数一律拒绝落盘（README/stats 也不覆盖）。
+MIN_ROWS = 41489
+
+
+def count_data_rows(path: str) -> int:
+    """现有表的数据行数（不含表头）；文件不存在 / 读不了 → 0。"""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            n = sum(1 for _ in fh)
+    except FileNotFoundError:
+        return 0
+    except OSError as e:
+        print(f"[guard] 读现有表失败（按 0 行处理）：{path}: {e}", file=sys.stderr)
+        return 0
+    return max(n - 1, 0)
+
+
+def guard_rows(new_rows: int, old_rows: int, min_rows: int) -> str:
+    """只增不减闸门：返回拒绝原因；空串 = 通过。"""
+    if new_rows < min_rows:
+        return f"新行数 {new_rows:,} < 硬下限 {min_rows:,}（口径：不得低于 2026-10-12 版 41,488 行）"
+    if new_rows < old_rows:
+        return f"新行数 {new_rows:,} < 现有表行数 {old_rows:,}（只增不减）"
+    return ""
 
 # 州 FIPS 前缀（GeoNames 只给 3 位县码，补上前缀才是 5 位 GEOID）
 STATE_FIPS = {
@@ -108,6 +136,8 @@ def main(argv=None) -> None:
     ap.add_argument("--src", default="", help="本地 US.txt（不填则联网下载）")
     ap.add_argument("--out", default=OUT_TSV)
     ap.add_argument("--readme", default=OUT_README)
+    ap.add_argument("--min-rows", type=int, default=MIN_ROWS,
+                    help=f"行数硬下限（默认 {MIN_ROWS:,}）；低于它或低于现有表一律不落盘")
     a = ap.parse_args(argv)
 
     tmp = tempfile.mkdtemp(prefix="zipdict-")
@@ -124,7 +154,18 @@ def main(argv=None) -> None:
             fips = (STATE_FIPS.get(st, "") + ccode.zfill(3)) if (st and ccode) else ""
             rows.append((zc, city, st, cty, fips))
 
-        os.makedirs(os.path.dirname(a.out), exist_ok=True)
+        os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
+
+        # ---------- 行数只增不减闸门（2026-12-02 加）：先把三条都摆出来 ----------
+        old_rows = count_data_rows(a.out)
+        reason = guard_rows(len(rows), old_rows, a.min_rows)
+        if reason:
+            print(f"[guard] 拒绝落盘：旧行数 {old_rows:,} ｜ 新行数 {len(rows):,} ｜ "
+                  f"硬下限 {a.min_rows:,} ｜ 拒绝原因：{reason}", file=sys.stderr)
+            print(f"[guard] 未写入 {a.out} / {a.readme} / zip_city.stats.json，退出码 3", file=sys.stderr)
+            return 3
+        print(f"[guard] 通过：旧行数 {old_rows:,} → 新行数 {len(rows):,}（硬下限 {a.min_rows:,}）")
+
         with open(a.out, "w", encoding="utf-8", newline="") as fh:
             fh.write("zip\tcity\tstate\tcounty\tcounty_fips\n")
             for r in rows:
@@ -176,9 +217,10 @@ def main(argv=None) -> None:
                    "multi_county": multi_cty, "no_city": no_city, "no_fips": no_fips},
                   open(os.path.join(os.path.dirname(a.out) or ".", "zip_city.stats.json"), "w",
                        encoding="utf-8"), ensure_ascii=False, indent=1)
+        return 0
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
