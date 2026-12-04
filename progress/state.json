@@ -49135,7 +49135,7 @@
    "error": "",
    "protocol": "arcgis_paged"
   },
-  "attempts": 1,
+  "attempts": 2,
   "done": false,
   "error": "",
   "kind": "RULE_GAP",
@@ -49174,7 +49174,7 @@
     "ratio": 1.0,
     "rows": 912600,
     "rule": "mapping@v1",
-    "seconds": 79.6,
+    "seconds": 46.8,
     "true_addr": 563024,
     "verdict": "GATE_FAIL",
     "why": "疑似凭空造数据：合规 912,598 条 > 真门牌号行 563,024 条×150% → 拒绝这套产物"
@@ -49211,7 +49211,7 @@
     "ratio": 0.013,
     "rows": 912600,
     "rule": "field_guess@v2",
-    "seconds": 128.3,
+    "seconds": 78.2,
     "true_addr": 563024,
     "verdict": "GATE_FAIL",
     "why": "合规 11721/912598 = 1%（阈 30%；总行 912,600，带地址 912,598，真门牌号 563,024）"
@@ -49248,7 +49248,7 @@
     "ratio": 0.0,
     "rows": 912600,
     "rule": "concat_addr@v2",
-    "seconds": 218.7,
+    "seconds": 142.2,
     "true_addr": 563024,
     "verdict": "GATE_FAIL",
     "why": "合规 0/912598 = 0%（阈 30%；总行 912,600，带地址 912,598，真门牌号 563,024）"
@@ -49285,7 +49285,7 @@
     "ratio": 1.0,
     "rows": 912600,
     "rule": "concat_addr@v1",
-    "seconds": 311.4,
+    "seconds": 197.2,
     "true_addr": 563024,
     "verdict": "GATE_FAIL",
     "why": "疑似凭空造数据：合规 912,457 条 > 真门牌号行 563,024 条×150% → 拒绝这套产物"
@@ -49322,7 +49322,7 @@
     "ratio": 0.0,
     "rows": 912600,
     "rule": "llm_us_ca_city_of_santa_cruz_santa_cruz_parcel_address@v1",
-    "seconds": 357.3,
+    "seconds": 225.9,
     "true_addr": 563024,
     "verdict": "GATE_FAIL",
     "why": "合规 0/912598 = 0%（阈 30%；总行 912,600，带地址 912,598，真门牌号 563,024）"
@@ -49359,16 +49359,16 @@
     "ratio": 0.0,
     "rows": 912600,
     "rule": "llm_us_pa_york_york_pa_address_points@v1",
-    "seconds": 409.1,
+    "seconds": 258.7,
     "true_addr": 563024,
     "verdict": "GATE_FAIL",
     "why": "合规 0/912598 = 0%（阈 30%；总行 912,600，带地址 912,598，真门牌号 563,024）"
    }
   ],
-  "seconds": 983.3,
+  "seconds": 833.0,
   "source_id": "us/fl/miami-dade",
   "stage": "triage",
-  "updated": "2026-12-02 08:51:08"
+  "updated": "2026-12-04 07:49:45"
  },
  "us/fl/nassau": {
   "attempts": 1,
@@ -127575,7 +127575,7 @@
    "error": "",
    "protocol": "arcgis_paged"
   },
-  "attempts": 1,
+  "attempts": 2,
   "done": false,
   "error": "",
   "kind": "RULE_GAP",
@@ -127614,7 +127614,7 @@
     "ratio": 0.999,
     "rows": 456300,
     "rule": "mapping@v1",
-    "seconds": 19.9,
+    "seconds": 33.7,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "疑似凭空造数据：合规 449,351 条 > 真门牌号行 46,532 条×150% → 拒绝这套产物"
@@ -127651,7 +127651,7 @@
     "ratio": 0.0,
     "rows": 456300,
     "rule": "field_guess@v2",
-    "seconds": 32.2,
+    "seconds": 51.7,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "合规 0/449973 = 0%（阈 30%；总行 456,300，带地址 449,973，真门牌号 46,532）"
@@ -127688,7 +127688,7 @@
     "ratio": 0.008,
     "rows": 456300,
     "rule": "concat_addr@v2",
-    "seconds": 56.9,
+    "seconds": 87.7,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "合规 3377/449973 = 1%（阈 30%；总行 456,300，带地址 449,973，真门牌号 46,532）"
@@ -127725,7 +127725,7 @@
     "ratio": 0.995,
     "rows": 456300,
     "rule": "concat_addr@v1",
-    "seconds": 79.9,
+    "seconds": 125.6,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "疑似凭空造数据：合规 447,889 条 > 真门牌号行 46,532 条×150% → 拒绝这套产物"
@@ -127762,7 +127762,7 @@
     "ratio": 0.0,
     "rows": 456300,
     "rule": "llm_us_ca_city_of_santa_cruz_santa_cruz_parcel_address@v1",
-    "seconds": 93.4,
+    "seconds": 145.1,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "合规 0/449973 = 0%（阈 30%；总行 456,300，带地址 449,973，真门牌号 46,532）"
@@ -127799,16 +127799,16 @@
     "ratio": 0.0,
     "rows": 456300,
     "rule": "llm_us_pa_york_york_pa_address_points@v1",
-    "seconds": 108.6,
+    "seconds": 167.9,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "合规 0/449973 = 0%（阈 30%；总行 456,300，带地址 449,973，真门牌号 46,532）"
    }
   ],
-  "seconds": 683.0,
+  "seconds": 742.3,
   "source_id": "us/mi/wayne",
   "stage": "triage",
-  "updated": "2026-12-02 08:50:50"
+  "updated": "2026-12-04 07:48:36"
  },
  "us/mn/aitkin": {
   "attempts": 1,
