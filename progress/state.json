@@ -49130,26 +49130,26 @@
  },
  "us/fl/miami-dade": {
   "archive": {
-   "bytes": 421586704,
+   "bytes": 438036257,
    "done": false,
    "error": "",
    "protocol": "arcgis_paged"
   },
-  "attempts": 2,
+  "attempts": 1,
   "done": false,
   "error": "",
   "kind": "RULE_GAP",
-  "reason": "本地抽查：有地址味但现有规则都洗不出（mapping@v1:疑似凭空造数据：合规 876,598 条 > 真门牌号行 540,752 条×150% → 拒绝这套产物；field_guess@v2:合规 11291/876598 = 1%（阈 30%；总行 876,600，带地址 876,598，真门牌号 540,752）；concat_addr@v2:合规 0/876598 = 0%（阈 30%；总行 876,600，带地址 876,598，真门牌号 540,752））→ 造新规则",
+  "reason": "本地抽查：有地址味但现有规则都洗不出（mapping@v1:疑似凭空造数据：合规 910,798 条 > 真门牌号行 561,929 条×150% → 拒绝这套产物；field_guess@v2:合规 11704/910798 = 1%（阈 30%；总行 910,800，带地址 910,798，真门牌号 561,929）；concat_addr@v2:合规 0/910798 = 0%（阈 30%；总行 910,800，带地址 910,798，真门牌号 561,929））→ 造新规则",
   "report": "out/triage/分诊-us__fl__miami-dade.json",
   "rule_chain": [
    {
     "addr_hint": 1.0,
-    "contentful": 876598,
+    "contentful": 910798,
     "coverage": 1.0,
     "exempt": null,
     "grade_hint": "A",
-    "kept": 876598,
-    "kept_contentful": 876598,
+    "kept": 910798,
+    "kept_contentful": 910798,
     "kind": "SHAPE",
     "notes": [],
     "quality": {
@@ -49168,25 +49168,25 @@
       "city": 0,
       "zip": 0
      },
-     "per_street": 132.74,
-     "streets": 6604
+     "per_street": 137.75,
+     "streets": 6612
     },
     "ratio": 1.0,
-    "rows": 876600,
+    "rows": 910800,
     "rule": "mapping@v1",
-    "seconds": 77.0,
-    "true_addr": 540752,
+    "seconds": 36.8,
+    "true_addr": 561929,
     "verdict": "GATE_FAIL",
-    "why": "疑似凭空造数据：合规 876,598 条 > 真门牌号行 540,752 条×150% → 拒绝这套产物"
+    "why": "疑似凭空造数据：合规 910,798 条 > 真门牌号行 561,929 条×150% → 拒绝这套产物"
    },
    {
     "addr_hint": 1.0,
-    "contentful": 876598,
+    "contentful": 910798,
     "coverage": 1.0,
     "exempt": null,
     "grade_hint": "A",
-    "kept": 11291,
-    "kept_contentful": 11291,
+    "kept": 11704,
+    "kept_contentful": 11704,
     "kind": "SHAPE",
     "notes": [],
     "quality": {
@@ -49202,23 +49202,23 @@
      },
      "max_junk": 0.2,
      "missing": {
-      "city": 11291,
+      "city": 11704,
       "zip": 0
      },
-     "per_street": 53.51,
+     "per_street": 55.47,
      "streets": 211
     },
     "ratio": 0.013,
-    "rows": 876600,
+    "rows": 910800,
     "rule": "field_guess@v2",
-    "seconds": 124.0,
-    "true_addr": 540752,
+    "seconds": 59.2,
+    "true_addr": 561929,
     "verdict": "GATE_FAIL",
-    "why": "合规 11291/876598 = 1%（阈 30%；总行 876,600，带地址 876,598，真门牌号 540,752）"
+    "why": "合规 11704/910798 = 1%（阈 30%；总行 910,800，带地址 910,798，真门牌号 561,929）"
    },
    {
     "addr_hint": 1.0,
-    "contentful": 876598,
+    "contentful": 910798,
     "coverage": 1.0,
     "exempt": null,
     "grade_hint": "A",
@@ -49246,21 +49246,21 @@
      "streets": 0
     },
     "ratio": 0.0,
-    "rows": 876600,
+    "rows": 910800,
     "rule": "concat_addr@v2",
-    "seconds": 210.6,
-    "true_addr": 540752,
+    "seconds": 101.4,
+    "true_addr": 561929,
     "verdict": "GATE_FAIL",
-    "why": "合规 0/876598 = 0%（阈 30%；总行 876,600，带地址 876,598，真门牌号 540,752）"
+    "why": "合规 0/910798 = 0%（阈 30%；总行 910,800，带地址 910,798，真门牌号 561,929）"
    },
    {
     "addr_hint": 1.0,
-    "contentful": 876598,
+    "contentful": 910798,
     "coverage": 1.0,
     "exempt": null,
     "grade_hint": "A",
-    "kept": 876465,
-    "kept_contentful": 876465,
+    "kept": 910657,
+    "kept_contentful": 910657,
     "kind": "SHAPE",
     "notes": [],
     "quality": {
@@ -49276,23 +49276,23 @@
      },
      "max_junk": 0.2,
      "missing": {
-      "city": 876465,
-      "zip": 876465
+      "city": 910657,
+      "zip": 910657
      },
-     "per_street": 132.78,
-     "streets": 6601
+     "per_street": 137.79,
+     "streets": 6609
     },
     "ratio": 1.0,
-    "rows": 876600,
+    "rows": 910800,
     "rule": "concat_addr@v1",
-    "seconds": 299.4,
-    "true_addr": 540752,
+    "seconds": 144.6,
+    "true_addr": 561929,
     "verdict": "GATE_FAIL",
-    "why": "疑似凭空造数据：合规 876,465 条 > 真门牌号行 540,752 条×150% → 拒绝这套产物"
+    "why": "疑似凭空造数据：合规 910,657 条 > 真门牌号行 561,929 条×150% → 拒绝这套产物"
    },
    {
     "addr_hint": 1.0,
-    "contentful": 876598,
+    "contentful": 910798,
     "coverage": 1.0,
     "exempt": null,
     "grade_hint": "A",
@@ -49320,16 +49320,16 @@
      "streets": 0
     },
     "ratio": 0.0,
-    "rows": 876600,
+    "rows": 910800,
     "rule": "llm_us_ca_city_of_santa_cruz_santa_cruz_parcel_address@v1",
-    "seconds": 342.8,
-    "true_addr": 540752,
+    "seconds": 165.1,
+    "true_addr": 561929,
     "verdict": "GATE_FAIL",
-    "why": "合规 0/876598 = 0%（阈 30%；总行 876,600，带地址 876,598，真门牌号 540,752）"
+    "why": "合规 0/910798 = 0%（阈 30%；总行 910,800，带地址 910,798，真门牌号 561,929）"
    },
    {
     "addr_hint": 1.0,
-    "contentful": 876598,
+    "contentful": 910798,
     "coverage": 1.0,
     "exempt": null,
     "grade_hint": "A",
@@ -49357,18 +49357,18 @@
      "streets": 0
     },
     "ratio": 0.0,
-    "rows": 876600,
+    "rows": 910800,
     "rule": "llm_us_pa_york_york_pa_address_points@v1",
-    "seconds": 392.3,
-    "true_addr": 540752,
+    "seconds": 189.0,
+    "true_addr": 561929,
     "verdict": "GATE_FAIL",
-    "why": "合规 0/876598 = 0%（阈 30%；总行 876,600，带地址 876,598，真门牌号 540,752）"
+    "why": "合规 0/910798 = 0%（阈 30%；总行 910,800，带地址 910,798，真门牌号 561,929）"
    }
   ],
-  "seconds": 967.2,
+  "seconds": 763.5,
   "source_id": "us/fl/miami-dade",
   "stage": "triage",
-  "updated": "2026-12-07 21:46:04"
+  "updated": "2026-12-08 07:37:30"
  },
  "us/fl/nassau": {
   "attempts": 1,
@@ -127570,26 +127570,26 @@
  },
  "us/mi/wayne": {
   "archive": {
-   "bytes": 135016092,
+   "bytes": 135568293,
    "done": false,
    "error": "",
    "protocol": "arcgis_paged"
   },
-  "attempts": 2,
+  "attempts": 1,
   "done": false,
   "error": "",
   "kind": "RULE_GAP",
-  "reason": "本地抽查：有地址味但现有规则都洗不出（mapping@v1:疑似凭空造数据：合规 447,184 条 > 真门牌号行 46,474 条×150% → 拒绝这套产物；field_guess@v2:合规 0/447805 = 0%（阈 30%；总行 453,600，带地址 447,805，真门牌号 46,474）；concat_addr@v2:合规 3377/447805 = 1%（阈 30%；总行 453,600，带地址 447,805，真门牌号 46,474））→ 造新规则",
+  "reason": "本地抽查：有地址味但现有规则都洗不出（mapping@v1:疑似凭空造数据：合规 448,663 条 > 真门牌号行 46,529 条×150% → 拒绝这套产物；field_guess@v2:合规 0/449285 = 0%（阈 30%；总行 455,400，带地址 449,285，真门牌号 46,529）；concat_addr@v2:合规 3377/449285 = 1%（阈 30%；总行 455,400，带地址 449,285，真门牌号 46,529））→ 造新规则",
   "report": "out/triage/分诊-us__mi__wayne.json",
   "rule_chain": [
    {
     "addr_hint": 0.6666666666666666,
-    "contentful": 447805,
+    "contentful": 449285,
     "coverage": 0.987,
     "exempt": null,
     "grade_hint": "A",
-    "kept": 447184,
-    "kept_contentful": 447184,
+    "kept": 448663,
+    "kept_contentful": 448663,
     "kind": "SHAPE",
     "notes": [],
     "quality": {
@@ -127608,20 +127608,20 @@
       "city": 17,
       "zip": 6491
      },
-     "per_street": 55.84,
-     "streets": 8008
+     "per_street": 55.92,
+     "streets": 8024
     },
     "ratio": 0.999,
-    "rows": 453600,
+    "rows": 455400,
     "rule": "mapping@v1",
-    "seconds": 20.1,
-    "true_addr": 46474,
+    "seconds": 26.1,
+    "true_addr": 46529,
     "verdict": "GATE_FAIL",
-    "why": "疑似凭空造数据：合规 447,184 条 > 真门牌号行 46,474 条×150% → 拒绝这套产物"
+    "why": "疑似凭空造数据：合规 448,663 条 > 真门牌号行 46,529 条×150% → 拒绝这套产物"
    },
    {
     "addr_hint": 0.6666666666666666,
-    "contentful": 447805,
+    "contentful": 449285,
     "coverage": 0.987,
     "exempt": null,
     "grade_hint": "A",
@@ -127649,16 +127649,16 @@
      "streets": 0
     },
     "ratio": 0.0,
-    "rows": 453600,
+    "rows": 455400,
     "rule": "field_guess@v2",
-    "seconds": 32.7,
-    "true_addr": 46474,
+    "seconds": 40.1,
+    "true_addr": 46529,
     "verdict": "GATE_FAIL",
-    "why": "合规 0/447805 = 0%（阈 30%；总行 453,600，带地址 447,805，真门牌号 46,474）"
+    "why": "合规 0/449285 = 0%（阈 30%；总行 455,400，带地址 449,285，真门牌号 46,529）"
    },
    {
     "addr_hint": 0.6666666666666666,
-    "contentful": 447805,
+    "contentful": 449285,
     "coverage": 0.987,
     "exempt": null,
     "grade_hint": "A",
@@ -127686,21 +127686,21 @@
      "streets": 64
     },
     "ratio": 0.008,
-    "rows": 453600,
+    "rows": 455400,
     "rule": "concat_addr@v2",
-    "seconds": 59.1,
-    "true_addr": 46474,
+    "seconds": 68.9,
+    "true_addr": 46529,
     "verdict": "GATE_FAIL",
-    "why": "合规 3377/447805 = 1%（阈 30%；总行 453,600，带地址 447,805，真门牌号 46,474）"
+    "why": "合规 3377/449285 = 1%（阈 30%；总行 455,400，带地址 449,285，真门牌号 46,529）"
    },
    {
     "addr_hint": 0.6666666666666666,
-    "contentful": 447805,
+    "contentful": 449285,
     "coverage": 0.987,
     "exempt": null,
     "grade_hint": "A",
-    "kept": 445721,
-    "kept_contentful": 445721,
+    "kept": 447201,
+    "kept_contentful": 447201,
     "kind": "SHAPE",
     "notes": [],
     "quality": {
@@ -127716,23 +127716,23 @@
      },
      "max_junk": 0.2,
      "missing": {
-      "city": 445721,
-      "zip": 445721
+      "city": 447201,
+      "zip": 447201
      },
-     "per_street": 50.1,
-     "streets": 8896
+     "per_street": 50.14,
+     "streets": 8919
     },
     "ratio": 0.995,
-    "rows": 453600,
+    "rows": 455400,
     "rule": "concat_addr@v1",
-    "seconds": 82.2,
-    "true_addr": 46474,
+    "seconds": 98.5,
+    "true_addr": 46529,
     "verdict": "GATE_FAIL",
-    "why": "疑似凭空造数据：合规 445,721 条 > 真门牌号行 46,474 条×150% → 拒绝这套产物"
+    "why": "疑似凭空造数据：合规 447,201 条 > 真门牌号行 46,529 条×150% → 拒绝这套产物"
    },
    {
     "addr_hint": 0.6666666666666666,
-    "contentful": 447805,
+    "contentful": 449285,
     "coverage": 0.987,
     "exempt": null,
     "grade_hint": "A",
@@ -127760,16 +127760,16 @@
      "streets": 0
     },
     "ratio": 0.0,
-    "rows": 453600,
+    "rows": 455400,
     "rule": "llm_us_ca_city_of_santa_cruz_santa_cruz_parcel_address@v1",
-    "seconds": 95.4,
-    "true_addr": 46474,
+    "seconds": 113.3,
+    "true_addr": 46529,
     "verdict": "GATE_FAIL",
-    "why": "合规 0/447805 = 0%（阈 30%；总行 453,600，带地址 447,805，真门牌号 46,474）"
+    "why": "合规 0/449285 = 0%（阈 30%；总行 455,400，带地址 449,285，真门牌号 46,529）"
    },
    {
     "addr_hint": 0.6666666666666666,
-    "contentful": 447805,
+    "contentful": 449285,
     "coverage": 0.987,
     "exempt": null,
     "grade_hint": "A",
@@ -127797,18 +127797,18 @@
      "streets": 0
     },
     "ratio": 0.0,
-    "rows": 453600,
+    "rows": 455400,
     "rule": "llm_us_pa_york_york_pa_address_points@v1",
-    "seconds": 110.4,
-    "true_addr": 46474,
+    "seconds": 130.9,
+    "true_addr": 46529,
     "verdict": "GATE_FAIL",
-    "why": "合规 0/447805 = 0%（阈 30%；总行 453,600，带地址 447,805，真门牌号 46,474）"
+    "why": "合规 0/449285 = 0%（阈 30%；总行 455,400，带地址 449,285，真门牌号 46,529）"
    }
   ],
-  "seconds": 684.7,
+  "seconds": 705.1,
   "source_id": "us/mi/wayne",
   "stage": "triage",
-  "updated": "2026-12-07 21:45:35"
+  "updated": "2026-12-08 07:36:13"
  },
  "us/mn/aitkin": {
   "attempts": 1,
