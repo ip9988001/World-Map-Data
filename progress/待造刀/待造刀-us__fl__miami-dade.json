@@ -1,0 +1,307 @@
+{
+ "source_id": "us/fl/miami-dade",
+ "kind": "RULE_GAP",
+ "reason": "本地抽查：有地址味但现有规则都洗不出（mapping@v1:疑似凭空造数据：合规 899,997 条 > 真门牌号行 555,852 条×150% → 拒绝这套产物；field_guess@v2:合规 11607/899997 = 1%（阈 30%；总行 900,000，带地址 899,997，真门牌号 555,852）；concat_addr@v2:合规 0/899997 = 0%（阈 30%；总行 900,000，带地址 899,997，真门牌号 555,852））→ 造新规则",
+ "decided_at": "2026-12-10 09:41:13",
+ "chain": [
+  {
+   "rule": "mapping@v1",
+   "rows": 900000,
+   "kept": 899997,
+   "contentful": 899997,
+   "kept_contentful": 899997,
+   "true_addr": 555852,
+   "ratio": 1.0,
+   "coverage": 1.0,
+   "addr_hint": 1.0,
+   "drops": {
+    "no_address_trace": 3
+   },
+   "verdict": "GATE_FAIL",
+   "kind": "SHAPE",
+   "grade_hint": "A",
+   "notes": [],
+   "exempt": null,
+   "quality": {
+    "missing": {
+     "city": 0,
+     "zip": 0
+    },
+    "junk_rate": 0.0,
+    "per_street": 136.03,
+    "streets": 6616,
+    "lim": {
+     "city": 0.2,
+     "zip": 0.2
+    },
+    "max_junk": 0.2,
+    "exempt": {
+     "city": false,
+     "zip": false
+    },
+    "contract": true
+   },
+   "why": "疑似凭空造数据：合规 899,997 条 > 真门牌号行 555,852 条×150% → 拒绝这套产物",
+   "seconds": 46.8
+  },
+  {
+   "rule": "field_guess@v2",
+   "rows": 900000,
+   "kept": 11607,
+   "contentful": 899997,
+   "kept_contentful": 11607,
+   "true_addr": 555852,
+   "ratio": 0.013,
+   "coverage": 1.0,
+   "addr_hint": 1.0,
+   "drops": {
+    "guess_street_not_text": 888390,
+    "no_address_trace": 3
+   },
+   "verdict": "GATE_FAIL",
+   "kind": "SHAPE",
+   "grade_hint": "A",
+   "notes": [],
+   "exempt": null,
+   "quality": {
+    "missing": {
+     "city": 11607,
+     "zip": 0
+    },
+    "junk_rate": 0.0,
+    "per_street": 54.75,
+    "streets": 212,
+    "lim": {
+     "city": 0.2,
+     "zip": 0.2
+    },
+    "max_junk": 0.2,
+    "exempt": {
+     "city": false,
+     "zip": false
+    },
+    "contract": true
+   },
+   "why": "合规 11607/899997 = 1%（阈 30%；总行 900,000，带地址 899,997，真门牌号 555,852）",
+   "seconds": 77.2
+  },
+  {
+   "rule": "concat_addr@v2",
+   "rows": 900000,
+   "kept": 0,
+   "contentful": 899997,
+   "kept_contentful": 0,
+   "true_addr": 555852,
+   "ratio": 0.0,
+   "coverage": 1.0,
+   "addr_hint": 1.0,
+   "drops": {
+    "v2_no_site_column": 899997,
+    "no_address_trace": 3
+   },
+   "verdict": "GATE_FAIL",
+   "kind": "SHAPE",
+   "grade_hint": "A",
+   "notes": [],
+   "exempt": null,
+   "quality": {
+    "missing": {
+     "city": 0,
+     "zip": 0
+    },
+    "junk_rate": 0.0,
+    "per_street": 0.0,
+    "streets": 0,
+    "lim": {
+     "city": 0.2,
+     "zip": 0.2
+    },
+    "max_junk": 0.2,
+    "exempt": {
+     "city": false,
+     "zip": false
+    },
+    "contract": true
+   },
+   "why": "合规 0/899997 = 0%（阈 30%；总行 900,000，带地址 899,997，真门牌号 555,852）",
+   "seconds": 137.7
+  },
+  {
+   "rule": "concat_addr@v1",
+   "rows": 900000,
+   "kept": 899865,
+   "contentful": 899997,
+   "kept_contentful": 899865,
+   "true_addr": 555852,
+   "ratio": 1.0,
+   "coverage": 1.0,
+   "addr_hint": 1.0,
+   "drops": {
+    "split_no_street": 132,
+    "no_address_trace": 3
+   },
+   "verdict": "GATE_FAIL",
+   "kind": "SHAPE",
+   "grade_hint": "A",
+   "notes": [],
+   "exempt": null,
+   "quality": {
+    "missing": {
+     "city": 899865,
+     "zip": 899865
+    },
+    "junk_rate": 0.0,
+    "per_street": 136.08,
+    "streets": 6613,
+    "lim": {
+     "city": 0.2,
+     "zip": 0.2
+    },
+    "max_junk": 0.2,
+    "exempt": {
+     "city": false,
+     "zip": false
+    },
+    "contract": true
+   },
+   "why": "疑似凭空造数据：合规 899,865 条 > 真门牌号行 555,852 条×150% → 拒绝这套产物",
+   "seconds": 191.0
+  },
+  {
+   "rule": "llm_us_ca_city_of_santa_cruz_santa_cruz_parcel_address@v1",
+   "rows": 900000,
+   "kept": 0,
+   "contentful": 899997,
+   "kept_contentful": 0,
+   "true_addr": 555852,
+   "ratio": 0.0,
+   "coverage": 1.0,
+   "addr_hint": 1.0,
+   "drops": {
+    "no_number": 899997,
+    "no_address_trace": 3
+   },
+   "verdict": "GATE_FAIL",
+   "kind": "SHAPE",
+   "grade_hint": "A",
+   "notes": [],
+   "exempt": null,
+   "quality": {
+    "missing": {
+     "city": 0,
+     "zip": 0
+    },
+    "junk_rate": 0.0,
+    "per_street": 0.0,
+    "streets": 0,
+    "lim": {
+     "city": 0.2,
+     "zip": 0.2
+    },
+    "max_junk": 0.2,
+    "exempt": {
+     "city": false,
+     "zip": false
+    },
+    "contract": true
+   },
+   "why": "合规 0/899997 = 0%（阈 30%；总行 900,000，带地址 899,997，真门牌号 555,852）",
+   "seconds": 219.0
+  },
+  {
+   "rule": "llm_us_pa_york_york_pa_address_points@v1",
+   "rows": 900000,
+   "kept": 0,
+   "contentful": 899997,
+   "kept_contentful": 0,
+   "true_addr": 555852,
+   "ratio": 0.0,
+   "coverage": 1.0,
+   "addr_hint": 1.0,
+   "drops": {
+    "no_number": 899997,
+    "no_address_trace": 3
+   },
+   "verdict": "GATE_FAIL",
+   "kind": "SHAPE",
+   "grade_hint": "A",
+   "notes": [],
+   "exempt": null,
+   "quality": {
+    "missing": {
+     "city": 0,
+     "zip": 0
+    },
+    "junk_rate": 0.0,
+    "per_street": 0.0,
+    "streets": 0,
+    "lim": {
+     "city": 0.2,
+     "zip": 0.2
+    },
+    "max_junk": 0.2,
+    "exempt": {
+     "city": false,
+     "zip": false
+    },
+    "contract": true
+   },
+   "why": "合规 0/899997 = 0%（阈 30%；总行 900,000，带地址 899,997，真门牌号 555,852）",
+   "seconds": 250.7
+  }
+ ],
+ "evidence": {},
+ "sample_rows": [
+  {
+   "OBJECTID": 1,
+   "ADDRESSID": 585310,
+   "FOLIO": "0232140244330",
+   "point_x": 945168.30352968,
+   "point_y": 544434.64842356,
+   "HSE_NUM": 5151,
+   "PRE_DIR": null,
+   "ST_NAME": "COLLINS",
+   "ST_TYPE": "AVE",
+   "SUF_DIR": null,
+   "ZIP": 33140,
+   "PLUS4": 2737,
+   "MUNIC": 2,
+   "MAILING_MUNIC": "MIAMI BEACH",
+   "SNAME": "5151  COLLINS AVE ",
+   "subaddressid": 354778,
+   "PARENT_FOLIO": "0232140240001",
+   "BLDG": null,
+   "UNIT": "1427",
+   "EnerGov": null,
+   "State": null,
+   "GlobalID": "848f183f-0138-4346-aa77-ad05bf4d9e51",
+   "_file": "features.ndjson"
+  }
+ ],
+ "sample_keys": [
+  "ADDRESSID",
+  "BLDG",
+  "EnerGov",
+  "FOLIO",
+  "GlobalID",
+  "HSE_NUM",
+  "MAILING_MUNIC",
+  "MUNIC",
+  "OBJECTID",
+  "PARENT_FOLIO",
+  "PLUS4",
+  "PRE_DIR",
+  "SNAME",
+  "ST_NAME",
+  "ST_TYPE",
+  "SUF_DIR",
+  "State",
+  "UNIT",
+  "ZIP",
+  "_file",
+  "point_x",
+  "point_y",
+  "subaddressid"
+ ],
+ "next_action": "造一把新刀（collectors/engines/ 新文件 + 注册表加一行）；不要改老引擎"
+}
