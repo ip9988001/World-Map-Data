@@ -1,8 +1,10 @@
 {
- "zip": 0,
- "sha256_16": "0b2d8e4336ae6e18",
- "generated": "2026-12-01 22:16:35",
+ "zip": 41692,
+ "sha256_16": "28eaea4ba27e53eb",
+ "generated": "2026-12-02 01:09:32",
  "multi_county": 0,
- "no_city": 0,
- "no_fips": 0
+ "no_city": 3,
+ "no_fips": 536,
+ "source": "123ip-us-zip-reference-v2.csv",
+ "no_state": 509
 }
