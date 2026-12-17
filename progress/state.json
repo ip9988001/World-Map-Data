@@ -49130,19 +49130,245 @@
  },
  "us/fl/miami-dade": {
   "archive": {
-   "bytes": 438039553,
+   "bytes": 438033789,
    "done": false,
-   "error": "RuntimeError: arcgis query error: {'code': 400, 'message': 'Cannot perform query. Invalid query parameters.', 'details': ['Unable to perform query. Please check your parameters.']}",
+   "error": "",
    "protocol": "arcgis_paged"
   },
-  "attempts": 1,
+  "attempts": 2,
   "done": false,
-  "error": "RuntimeError: arcgis query error: {'code': 400, 'message': 'Cannot perform query. Invalid query parameters.', 'details': ['Unable to perform query. Please check your parameters.']}",
-  "kind": "TRANSIENT",
-  "seconds": 58.4,
+  "error": "",
+  "kind": "RULE_GAP",
+  "reason": "本地抽查：有地址味但现有规则都洗不出（mapping@v1:疑似凭空造数据：合规 910,796 条 > 真门牌号行 562,121 条×150% → 拒绝这套产物；field_guess@v2:合规 11641/910796 = 1%（阈 30%；总行 910,800，带地址 910,796，真门牌号 562,121）；concat_addr@v2:合规 0/910796 = 0%（阈 30%；总行 910,800，带地址 910,796，真门牌号 562,121））→ 造新规则",
+  "report": "out/triage/分诊-us__fl__miami-dade.json",
+  "rule_chain": [
+   {
+    "addr_hint": 1.0,
+    "contentful": 910796,
+    "coverage": 1.0,
+    "exempt": null,
+    "grade_hint": "A",
+    "kept": 910796,
+    "kept_contentful": 910796,
+    "kind": "SHAPE",
+    "notes": [],
+    "quality": {
+     "contract": true,
+     "exempt": {
+      "city": false,
+      "zip": false
+     },
+     "junk_rate": 0.0,
+     "lim": {
+      "city": 0.2,
+      "zip": 0.2
+     },
+     "max_junk": 0.2,
+     "missing": {
+      "city": 0,
+      "zip": 0
+     },
+     "per_street": 137.4,
+     "streets": 6629
+    },
+    "ratio": 1.0,
+    "rows": 910800,
+    "rule": "mapping@v1",
+    "seconds": 46.5,
+    "true_addr": 562121,
+    "verdict": "GATE_FAIL",
+    "why": "疑似凭空造数据：合规 910,796 条 > 真门牌号行 562,121 条×150% → 拒绝这套产物"
+   },
+   {
+    "addr_hint": 1.0,
+    "contentful": 910796,
+    "coverage": 1.0,
+    "exempt": null,
+    "grade_hint": "A",
+    "kept": 11641,
+    "kept_contentful": 11641,
+    "kind": "SHAPE",
+    "notes": [],
+    "quality": {
+     "contract": true,
+     "exempt": {
+      "city": false,
+      "zip": false
+     },
+     "junk_rate": 0.0,
+     "lim": {
+      "city": 0.2,
+      "zip": 0.2
+     },
+     "max_junk": 0.2,
+     "missing": {
+      "city": 11641,
+      "zip": 0
+     },
+     "per_street": 54.91,
+     "streets": 212
+    },
+    "ratio": 0.013,
+    "rows": 910800,
+    "rule": "field_guess@v2",
+    "seconds": 77.7,
+    "true_addr": 562121,
+    "verdict": "GATE_FAIL",
+    "why": "合规 11641/910796 = 1%（阈 30%；总行 910,800，带地址 910,796，真门牌号 562,121）"
+   },
+   {
+    "addr_hint": 1.0,
+    "contentful": 910796,
+    "coverage": 1.0,
+    "exempt": null,
+    "grade_hint": "A",
+    "kept": 0,
+    "kept_contentful": 0,
+    "kind": "SHAPE",
+    "notes": [],
+    "quality": {
+     "contract": true,
+     "exempt": {
+      "city": false,
+      "zip": false
+     },
+     "junk_rate": 0.0,
+     "lim": {
+      "city": 0.2,
+      "zip": 0.2
+     },
+     "max_junk": 0.2,
+     "missing": {
+      "city": 0,
+      "zip": 0
+     },
+     "per_street": 0.0,
+     "streets": 0
+    },
+    "ratio": 0.0,
+    "rows": 910800,
+    "rule": "concat_addr@v2",
+    "seconds": 139.8,
+    "true_addr": 562121,
+    "verdict": "GATE_FAIL",
+    "why": "合规 0/910796 = 0%（阈 30%；总行 910,800，带地址 910,796，真门牌号 562,121）"
+   },
+   {
+    "addr_hint": 1.0,
+    "contentful": 910796,
+    "coverage": 1.0,
+    "exempt": null,
+    "grade_hint": "A",
+    "kept": 910656,
+    "kept_contentful": 910656,
+    "kind": "SHAPE",
+    "notes": [],
+    "quality": {
+     "contract": true,
+     "exempt": {
+      "city": false,
+      "zip": false
+     },
+     "junk_rate": 0.0,
+     "lim": {
+      "city": 0.2,
+      "zip": 0.2
+     },
+     "max_junk": 0.2,
+     "missing": {
+      "city": 910656,
+      "zip": 910656
+     },
+     "per_street": 137.44,
+     "streets": 6626
+    },
+    "ratio": 1.0,
+    "rows": 910800,
+    "rule": "concat_addr@v1",
+    "seconds": 193.5,
+    "true_addr": 562121,
+    "verdict": "GATE_FAIL",
+    "why": "疑似凭空造数据：合规 910,656 条 > 真门牌号行 562,121 条×150% → 拒绝这套产物"
+   },
+   {
+    "addr_hint": 1.0,
+    "contentful": 910796,
+    "coverage": 1.0,
+    "exempt": null,
+    "grade_hint": "A",
+    "kept": 0,
+    "kept_contentful": 0,
+    "kind": "SHAPE",
+    "notes": [],
+    "quality": {
+     "contract": true,
+     "exempt": {
+      "city": false,
+      "zip": false
+     },
+     "junk_rate": 0.0,
+     "lim": {
+      "city": 0.2,
+      "zip": 0.2
+     },
+     "max_junk": 0.2,
+     "missing": {
+      "city": 0,
+      "zip": 0
+     },
+     "per_street": 0.0,
+     "streets": 0
+    },
+    "ratio": 0.0,
+    "rows": 910800,
+    "rule": "llm_us_ca_city_of_santa_cruz_santa_cruz_parcel_address@v1",
+    "seconds": 221.5,
+    "true_addr": 562121,
+    "verdict": "GATE_FAIL",
+    "why": "合规 0/910796 = 0%（阈 30%；总行 910,800，带地址 910,796，真门牌号 562,121）"
+   },
+   {
+    "addr_hint": 1.0,
+    "contentful": 910796,
+    "coverage": 1.0,
+    "exempt": null,
+    "grade_hint": "A",
+    "kept": 0,
+    "kept_contentful": 0,
+    "kind": "SHAPE",
+    "notes": [],
+    "quality": {
+     "contract": true,
+     "exempt": {
+      "city": false,
+      "zip": false
+     },
+     "junk_rate": 0.0,
+     "lim": {
+      "city": 0.2,
+      "zip": 0.2
+     },
+     "max_junk": 0.2,
+     "missing": {
+      "city": 0,
+      "zip": 0
+     },
+     "per_street": 0.0,
+     "streets": 0
+    },
+    "ratio": 0.0,
+    "rows": 910800,
+    "rule": "llm_us_pa_york_york_pa_address_points@v1",
+    "seconds": 253.0,
+    "true_addr": 562121,
+    "verdict": "GATE_FAIL",
+    "why": "合规 0/910796 = 0%（阈 30%；总行 910,800，带地址 910,796，真门牌号 562,121）"
+   }
+  ],
+  "seconds": 827.2,
   "source_id": "us/fl/miami-dade",
-  "stage": "fetch",
-  "updated": "2026-12-16 21:41:56"
+  "stage": "triage",
+  "updated": "2026-12-17 02:17:45"
  },
  "us/fl/nassau": {
   "attempts": 1,
@@ -127349,7 +127575,7 @@
    "error": "",
    "protocol": "arcgis_paged"
   },
-  "attempts": 1,
+  "attempts": 2,
   "done": false,
   "error": "",
   "kind": "RULE_GAP",
@@ -127388,7 +127614,7 @@
     "ratio": 0.999,
     "rows": 456300,
     "rule": "mapping@v1",
-    "seconds": 33.5,
+    "seconds": 19.4,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "疑似凭空造数据：合规 449,351 条 > 真门牌号行 46,532 条×150% → 拒绝这套产物"
@@ -127425,7 +127651,7 @@
     "ratio": 0.0,
     "rows": 456300,
     "rule": "field_guess@v2",
-    "seconds": 51.6,
+    "seconds": 30.0,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "合规 0/449973 = 0%（阈 30%；总行 456,300，带地址 449,973，真门牌号 46,532）"
@@ -127462,7 +127688,7 @@
     "ratio": 0.008,
     "rows": 456300,
     "rule": "concat_addr@v2",
-    "seconds": 88.4,
+    "seconds": 50.9,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "合规 3377/449973 = 1%（阈 30%；总行 456,300，带地址 449,973，真门牌号 46,532）"
@@ -127499,7 +127725,7 @@
     "ratio": 0.995,
     "rows": 456300,
     "rule": "concat_addr@v1",
-    "seconds": 127.1,
+    "seconds": 72.5,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "疑似凭空造数据：合规 447,889 条 > 真门牌号行 46,532 条×150% → 拒绝这套产物"
@@ -127536,7 +127762,7 @@
     "ratio": 0.0,
     "rows": 456300,
     "rule": "llm_us_ca_city_of_santa_cruz_santa_cruz_parcel_address@v1",
-    "seconds": 147.0,
+    "seconds": 83.7,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "合规 0/449973 = 0%（阈 30%；总行 456,300，带地址 449,973，真门牌号 46,532）"
@@ -127573,16 +127799,16 @@
     "ratio": 0.0,
     "rows": 456300,
     "rule": "llm_us_pa_york_york_pa_address_points@v1",
-    "seconds": 170.1,
+    "seconds": 96.6,
     "true_addr": 46532,
     "verdict": "GATE_FAIL",
     "why": "合规 0/449973 = 0%（阈 30%；总行 456,300，带地址 449,973，真门牌号 46,532）"
    }
   ],
-  "seconds": 743.9,
+  "seconds": 670.4,
   "source_id": "us/mi/wayne",
   "stage": "triage",
-  "updated": "2026-12-16 21:40:20"
+  "updated": "2026-12-17 02:16:29"
  },
  "us/mn/aitkin": {
   "attempts": 1,
