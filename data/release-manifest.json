@@ -1,7 +1,7 @@
 {
  "a_policy": "A=五要素齐且推断字段≤1（默认；字典只补空缺、标记为 zip_map）",
  "dedup_removed": 16549063,
- "generated": "2026-12-23 00:52:17",
+ "generated": "2026-12-24 02:55:05",
  "grades": {
   "A": 42497128,
   "B": 0,
@@ -16,7 +16,7 @@
  "merged": {
   "bytes": 457394944,
   "rows": 67306286,
-  "sha256": "f7721c60acc9276295f424048cc396d7403003e0d877ee717b897529c94044fa"
+  "sha256": "6ba30122d0856b59e3f8c42f423734e78376b5872031fa34e009ceb5bd95b0f5"
  },
  "multi_source_records": 2699679,
  "parsed_source": "parsed",
@@ -248,7 +248,7 @@
   },
   "sources_json": {
    "count": 1065,
-   "sha256": "89a6be61834a178a28e278ca2be8bbf4f7be730b754f293eb913f46859c47222"
+   "sha256": "ca4d822533546df6bc023eb9dd13e8e839d809108e0402c65120f9fcc90d3d88"
   }
  },
  "states": {
@@ -276,7 +276,7 @@
    },
    "multi_source": 39,
    "rows": 193286,
-   "sha256": "645821471aac060283081eca54bfd3237bdd8bada6f934b624cb9d6a71df3f27",
+   "sha256": "3618a466e6eceb8b6c1633e696593a311a0fe6911e7be3c0226be673277d2b84",
    "unique_keys": 193286
   },
   "AL": {
@@ -303,7 +303,7 @@
    },
    "multi_source": 106001,
    "rows": 1185477,
-   "sha256": "f7b0edc886efe684e2420b91d648f67f890eadc3f36a0aa182267380f0aa6738",
+   "sha256": "696cb403430a22239f8156e8d49e57547612a3a908e71388b0a2be29a32c7af2",
    "unique_keys": 1185477
   },
   "AR": {
@@ -330,7 +330,7 @@
    },
    "multi_source": 2279,
    "rows": 398341,
-   "sha256": "733d9f5771a5e1b3868ac9382072bab34f23065c1e7d2dcbe1ef74ec1d1079d1",
+   "sha256": "7dfbddcc191e59243cc2581b597b6ba384fc50915a104aa167f6026bf455a7a0",
    "unique_keys": 398341
   },
   "AZ": {
@@ -357,7 +357,7 @@
    },
    "multi_source": 51272,
    "rows": 2067548,
-   "sha256": "1a0fb3bc8bb347ede7cd82a402e629ff690715dcfa7a0d3229fc569a7e6b36e8",
+   "sha256": "0c04c9cac0019fc422e5fbda6dc33e51f6bc52e4032c57997a65852cb9a6cd0a",
    "unique_keys": 2067548
   },
   "CA": {
@@ -384,7 +384,7 @@
    },
    "multi_source": 404313,
    "rows": 7641005,
-   "sha256": "e835d96b73eb2f1fd704328e8600feb24232e52f26235ea40e34967600eec512",
+   "sha256": "6bb89417f0080f7486fd31dee320b1aaa1698e4666056d01c5dfdd3dbabaae22",
    "unique_keys": 7641005
   },
   "CO": {
@@ -411,7 +411,7 @@
    },
    "multi_source": 124800,
    "rows": 1739737,
-   "sha256": "3a5f5e9e322010ff49dc68f776498298d6a48b7824a3178ffe2ac80950bdffb8",
+   "sha256": "f55236b5a58db6d45510c55777d79919e872b9e8a87c3b2dbcd5afcf0f3b58ab",
    "unique_keys": 1739737
   },
   "CT": {
@@ -438,7 +438,7 @@
    },
    "multi_source": 226,
    "rows": 181361,
-   "sha256": "b67e8f2a50bd7de5548ffeb73ab7e6e36c57e3fb02a4c884999446a61f859961",
+   "sha256": "3c89f437608ae028550008484c78aa53cb1d2e4c9353ed99ae4b304494c2052e",
    "unique_keys": 181361
   },
   "DC": {
@@ -465,7 +465,7 @@
    },
    "multi_source": 0,
    "rows": 12,
-   "sha256": "48c491414ef3d60a6d1a9ab7943bb2e5d9130438370b6c8b35f7ea9e72cf3b1f",
+   "sha256": "86fd32d3acee22742a96692b74a45a871e4621b899b5f2de2fcdc633ef8c6b13",
    "unique_keys": 12
   },
   "DE": {
@@ -492,7 +492,7 @@
    },
    "multi_source": 0,
    "rows": 204446,
-   "sha256": "4e95f5c02527f7fed4d7756650fc3e15b3ed525b49b076fdd0dc013c063c3701",
+   "sha256": "1bc0f141fd921b8ac43aa111a6118cb6e878bf20f42591eae63dca6dc03212cd",
    "unique_keys": 204446
   },
   "FL": {
@@ -519,7 +519,7 @@
    },
    "multi_source": 44935,
    "rows": 6556084,
-   "sha256": "35883cfe75d521f0d905047bdaaa1892e1c504b9a4be9eff2fe05cd434c569b0",
+   "sha256": "2f1edd2816dc1a06cac7f465b73581722fdea39dd3726a9b404d5167cb6277ba",
    "unique_keys": 6556084
   },
   "GA": {
@@ -546,7 +546,7 @@
    },
    "multi_source": 284192,
    "rows": 3266188,
-   "sha256": "277010f1214ac97b96d9a21f7a7f579b4cf214a11a8b602aa5b886a71cfd5e90",
+   "sha256": "5860353e897135d3767c0b1f0a4dd51859467ceaeb6682ae976a9baadb8a5853",
    "unique_keys": 3266188
   },
   "GU": {
@@ -573,7 +573,7 @@
    },
    "multi_source": 0,
    "rows": 1,
-   "sha256": "a27ca4ffd8b49825fa77af6c2bab523d43822fdaaf77292945a8a35519f38dfa",
+   "sha256": "d1725e462bcd8028952b52d61451b3f9bfc534f8eb2d4a3b18e86e0d57cb4df8",
    "unique_keys": 1
   },
   "HI": {
@@ -600,7 +600,7 @@
    },
    "multi_source": 4,
    "rows": 190577,
-   "sha256": "8325d28e2d48ed30c40e2ec508cc23325f2fb4dfbf76dca692d705cd85017218",
+   "sha256": "3771ec17c05b123bb369a802825f9f06d0f6d3bc2e7479a008e443bb5213aee0",
    "unique_keys": 190577
   },
   "IA": {
@@ -627,7 +627,7 @@
    },
    "multi_source": 1567,
    "rows": 259691,
-   "sha256": "d454944a9177049b4159ac63bc59b356d164218d9891814364cb8da28e18c9d9",
+   "sha256": "45e328cc98dd3b4b96eeb4faf9b3656fc10398ecf254ff3c1e7b0d28fd70c9d3",
    "unique_keys": 259691
   },
   "ID": {
@@ -654,7 +654,7 @@
    },
    "multi_source": 56141,
    "rows": 781898,
-   "sha256": "da059f9879ed90dbdbeb43d65c25af67a2bb5908607baa149a9337ffba39932f",
+   "sha256": "fc1f502161f751ceff3814b4300808a650b8ad89094eea2dc2de956434c9a061",
    "unique_keys": 781898
   },
   "IL": {
@@ -681,7 +681,7 @@
    },
    "multi_source": 32012,
    "rows": 1827900,
-   "sha256": "4944d4d0ba3179bc1e29acdfb14fb4968d6457b7248766d5d2305f47ec7a9fea",
+   "sha256": "920d9a4b1baff0b1631145f2c88135b84579cd9f395f1855e4db9149a7d8e163",
    "unique_keys": 1827900
   },
   "IN": {
@@ -708,7 +708,7 @@
    },
    "multi_source": 20270,
    "rows": 1688201,
-   "sha256": "f4f09a5efa5bcc112a5eda211bb23cc29acf38333c305445e733805e4b96a3fe",
+   "sha256": "8c41faab1e9ced80e2a3dee0afd2ccee80f0fc2714846444273033fc6ab8614c",
    "unique_keys": 1688201
   },
   "KS": {
@@ -735,7 +735,7 @@
    },
    "multi_source": 60218,
    "rows": 1254105,
-   "sha256": "827e8cff68050c5546713a804452babbae675757ca8f8014e2f1430a643c8374",
+   "sha256": "2a214b17b63bfe878a48b1a0f96d196f13fbac52a4ce6c4e025b3c8a0c6a5305",
    "unique_keys": 1254105
   },
   "KY": {
@@ -762,7 +762,7 @@
    },
    "multi_source": 233,
    "rows": 696816,
-   "sha256": "dccb21bec6969c4573a38f37c8abff01f15a82afeabe318563398c315ab64999",
+   "sha256": "562c7509ca0a1f69e55169865534b545f41b7325d4c57a6d3f555b3e409033ff",
    "unique_keys": 696816
   },
   "LA": {
@@ -789,7 +789,7 @@
    },
    "multi_source": 192,
    "rows": 697790,
-   "sha256": "684a9febcbd01c857194797a6fd6988807a80f9d223531bb08af20a26643165c",
+   "sha256": "bf1705f3922a4f444ed55d19a63f70737b9eca15961168871e666d72999a671e",
    "unique_keys": 697790
   },
   "MA": {
@@ -816,7 +816,7 @@
    },
    "multi_source": 0,
    "rows": 171317,
-   "sha256": "96c1b4ee3a58f2f2a1c0adc801f4729b6a3450f7d1045fa204eb568c39493854",
+   "sha256": "ead685234eb8aa745695022de184f86ae503738b75a9c0504a8e7d0a16a67bc5",
    "unique_keys": 171317
   },
   "MD": {
@@ -843,7 +843,7 @@
    },
    "multi_source": 34856,
    "rows": 1550991,
-   "sha256": "9ceed4e33216b19da89834197bf4f9a90f4eeb2c0cdbd816ff7f63cc6f871db8",
+   "sha256": "73a7e062525ed5a2999757faab6aa7fb8105c4ea35416dd98c648e3d6ced5535",
    "unique_keys": 1550991
   },
   "ME": {
@@ -870,7 +870,7 @@
    },
    "multi_source": 1,
    "rows": 696840,
-   "sha256": "1a7e36a906c5b604427f86d0d87e4a026ca896d8473ed6527b31d3fac2f03e73",
+   "sha256": "14123b9b79b94705ab57fefb4914b3fe77a39c831a455174683acda1a53d2a70",
    "unique_keys": 696840
   },
   "MI": {
@@ -897,7 +897,7 @@
    },
    "multi_source": 36194,
    "rows": 2044256,
-   "sha256": "d3e537e69fc1a60ac1853c507dee23cac86557d5cde4e9ed3d46caeb8a210563",
+   "sha256": "afee38d1ffc197a39dd5701e740ccf3708084dd0f6d381148ff21a59ba6e0023",
    "unique_keys": 2044256
   },
   "MN": {
@@ -924,7 +924,7 @@
    },
    "multi_source": 5589,
    "rows": 1552038,
-   "sha256": "6be9eb04fe9d178a157e3843ae8c6a058bcdfe7aa1af61156c4fd4ffcf91695d",
+   "sha256": "52ebb08ca880828277c32db583d97593a005afb846e161122bfe93bc9211b7fe",
    "unique_keys": 1552038
   },
   "MO": {
@@ -951,7 +951,7 @@
    },
    "multi_source": 135624,
    "rows": 1472604,
-   "sha256": "4521f2576d713bd5028811a8c66e2abbde76584de30e2b5c7844987a43c54ca2",
+   "sha256": "5b803c08d5a7e98030aab52a47f86daf76478a11758ff3a693cc02496ecd10ae",
    "unique_keys": 1472604
   },
   "MS": {
@@ -978,7 +978,7 @@
    },
    "multi_source": 301,
    "rows": 204559,
-   "sha256": "a64634c868b162e6ef47c4dafd012319dd3717499d39e5caa8e27a5f52d36e35",
+   "sha256": "78b9bd15a190c7fe365f15c410ba653b16e3e8d4c280b64947b09f9c93a43151",
    "unique_keys": 204559
   },
   "MT": {
@@ -1005,7 +1005,7 @@
    },
    "multi_source": 0,
    "rows": 35886,
-   "sha256": "414bedcdc7635da916c2651065d9209954476dd3fa85402c6a2823513cb63c47",
+   "sha256": "2d1fccfbd34f9dd263c36388305bc910152bdc6ca2ba7eb1f19fffbee442d3c0",
    "unique_keys": 35886
   },
   "NC": {
@@ -1032,7 +1032,7 @@
    },
    "multi_source": 2151,
    "rows": 1560057,
-   "sha256": "353a3d95c2387c34bd0b8cdcc5765d401b2333f1453131828fedfaa15d991845",
+   "sha256": "2a95274c946db98a125bca6c10528f3ca4655a0303c25b53290d70b3dc02886b",
    "unique_keys": 1560057
   },
   "ND": {
@@ -1059,7 +1059,7 @@
    },
    "multi_source": 106591,
    "rows": 543962,
-   "sha256": "df6d1b51d60bfc956b7cf80e699b6cd4e91f96ff99ab8ae1be4939243175aea2",
+   "sha256": "9009bddd4e24b994a6770f3c40b04ed2befb1d0b44087cd4138216bd5769dc0a",
    "unique_keys": 543962
   },
   "NE": {
@@ -1086,7 +1086,7 @@
    },
    "multi_source": 0,
    "rows": 313349,
-   "sha256": "30bf3fe09bf920fe0ab1fb25ae37625c6fc58e1a5bb3c2ae0a9bc3077400e15e",
+   "sha256": "cf82920c6539e9f4207cd1c03f31ba64a9ceafd3ace89abf933b1726981cb0cc",
    "unique_keys": 313349
   },
   "NH": {
@@ -1113,7 +1113,7 @@
    },
    "multi_source": 0,
    "rows": 556464,
-   "sha256": "72fe0a7c59a3f3ed7a904f4a725dca52d570486fcb931b78aa963c956cba7219",
+   "sha256": "4cedcc8f996083ad8b483fa9c45daf67868e2b8bcaee3b84307c318bd312a50a",
    "unique_keys": 556464
   },
   "NJ": {
@@ -1140,7 +1140,7 @@
    },
    "multi_source": 4260,
    "rows": 511412,
-   "sha256": "67355fabc3e42d4ff113c7486c141a7c74ae0381321f270177cf3a59060b1541",
+   "sha256": "d55d10acff4738cf777b901a9b5853524992b6cff5e49045524d3a0b1c50419a",
    "unique_keys": 511412
   },
   "NM": {
@@ -1167,7 +1167,7 @@
    },
    "multi_source": 43607,
    "rows": 440328,
-   "sha256": "ea8f69411c66cdacf39833a67f67b655ae1eac6a773f7a5ac363c8a041d2da07",
+   "sha256": "eed556382f2f05a168d9e078861047d26c1af54a014ed95cf3c4f51759f49f72",
    "unique_keys": 440328
   },
   "NV": {
@@ -1194,7 +1194,7 @@
    },
    "multi_source": 392,
    "rows": 727524,
-   "sha256": "8a3fe07f454d9778dd12e83a03f7103a41c0b17ae85de50d70244c0d40e765b6",
+   "sha256": "58e45089b1aa092218794cb3f5ac1580ae345105b23feb3de12444304f5af010",
    "unique_keys": 727524
   },
   "NY": {
@@ -1221,7 +1221,7 @@
    },
    "multi_source": 854,
    "rows": 1908870,
-   "sha256": "08d6607bb01e49fa577ba151cddcbe2e2088258ab699c6a152360f527baa3df0",
+   "sha256": "003bb32968c02bbcbcb2fe416c9b063be34a32c1c6e1ebaa23e00a9c96496dbd",
    "unique_keys": 1908870
   },
   "OH": {
@@ -1248,7 +1248,7 @@
    },
    "multi_source": 60788,
    "rows": 1541461,
-   "sha256": "3863fcb79ab5b96207f89ad43ebeb72a45b3356446989a29261a698851d112bf",
+   "sha256": "56f3214c0a588283f44ec1b83874823ada468666b76ebbd697806009448a6eda",
    "unique_keys": 1541461
   },
   "OK": {
@@ -1275,7 +1275,7 @@
    },
    "multi_source": 9,
    "rows": 373954,
-   "sha256": "dd1816022ac0010286e484927da779530441f511e127f1192685f19178f4c6ec",
+   "sha256": "8b76fd4609b783017d08ea6bda6d73e27d41936c46ff3501e04f0dc780f5d68c",
    "unique_keys": 373954
   },
   "OR": {
@@ -1302,7 +1302,7 @@
    },
    "multi_source": 352430,
    "rows": 1838824,
-   "sha256": "ca83d69e3f77657ad7d56ab741ca7328d52a3ea1d57faf30b3bb35560401edd8",
+   "sha256": "923d7265ab9244a069816f174eeab6e609c3c33755ea4bef9248e10fdb333153",
    "unique_keys": 1838824
   },
   "PA": {
@@ -1329,7 +1329,7 @@
    },
    "multi_source": 32217,
    "rows": 3172695,
-   "sha256": "af6d83723c58e0100db390def85ef9e9d983954ba0f268c8e0da35ee81c247c0",
+   "sha256": "9c6752c43a9e2993e75fc34daba4152e1b99bb00f906ea233bc07ea4b4728cee",
    "unique_keys": 3172695
   },
   "RI": {
@@ -1356,7 +1356,7 @@
    },
    "multi_source": 0,
    "rows": 385752,
-   "sha256": "3a1abe6faac1e9db762ade2f1576c60c4aded863f7d190f07b18d7ee51a5b551",
+   "sha256": "dfe3c15842b9fae762f85cad81652c37343c7b29b569f42a6d89c88238bec551",
    "unique_keys": 385752
   },
   "SC": {
@@ -1383,7 +1383,7 @@
    },
    "multi_source": 9927,
    "rows": 1331795,
-   "sha256": "bf60eeac4464ca68423e4e16d1f5098da5e4b12597dac1f2e5e8508edffba6a2",
+   "sha256": "945a35185920188e64fc6238db3ae630d86940b0b75f4d8fee223be1c8587fb2",
    "unique_keys": 1331795
   },
   "SD": {
@@ -1410,7 +1410,7 @@
    },
    "multi_source": 988,
    "rows": 171475,
-   "sha256": "f72440bedeeb8efa6e06a01531ee1fd4786aaee9076865979ade999786f93f74",
+   "sha256": "200c75260c5488ed53016d1c30335f3814ee793f0b2a1ed06be461ea410b2c65",
    "unique_keys": 171475
   },
   "TN": {
@@ -1437,7 +1437,7 @@
    },
    "multi_source": 9552,
    "rows": 1234649,
-   "sha256": "916f0f2772507e925f683cc72dd436a430a20a7fc21ed4d2ded4b867987c8c87",
+   "sha256": "7ac126f5921fd4f3dba81f2fcaabc212f01d3a9ecc38f73e22da929ee4403424",
    "unique_keys": 1234649
   },
   "TX": {
@@ -1464,7 +1464,7 @@
    },
    "multi_source": 197053,
    "rows": 4200152,
-   "sha256": "00242fc326fe639c32e3545c63b07bce887ec2460506ca3ffd25347d5e873b99",
+   "sha256": "24b55c745e0b787aa395b7242038e088381ca190645a108111689d01c0792b89",
    "unique_keys": 4200152
   },
   "UT": {
@@ -1491,7 +1491,7 @@
    },
    "multi_source": 670,
    "rows": 872441,
-   "sha256": "12ee329c09a5d7fdf50294758122af814fbe810fc921d5b446757c7adfd09de1",
+   "sha256": "7bf0c3bdb640dee9e7a3c5b52ce48e178fc90b0221236890f8f00ac253393ca6",
    "unique_keys": 872441
   },
   "VA": {
@@ -1518,7 +1518,7 @@
    },
    "multi_source": 13926,
    "rows": 1844413,
-   "sha256": "41b0160ae53b4ea937872e71a793e1d8c64e32526f59fbda0422485a413952b3",
+   "sha256": "0b8aa52993d0d8e8a976fd733446bd31d1263f32003200de71f64fce4921837c",
    "unique_keys": 1844413
   },
   "VT": {
@@ -1545,7 +1545,7 @@
    },
    "multi_source": 0,
    "rows": 331262,
-   "sha256": "e5d23864571a1ef6da5dbbd2a6c7cd1ea2161a6f1a1c5c88a0bab4a517ac13b0",
+   "sha256": "93d9e2b8be9aced91679d3d223e85297b3a61f0fe9a3bf44a5d4276e178e99d9",
    "unique_keys": 331262
   },
   "WA": {
@@ -1572,7 +1572,7 @@
    },
    "multi_source": 94859,
    "rows": 1783161,
-   "sha256": "3e3f533e830f0689203f5c034262aae80bbb99779d762e28faebdb1914bd299b",
+   "sha256": "30e4e906c39de0898baf2fd94e6629c41ec773a372e35e6ab3af7cb39e71b0a7",
    "unique_keys": 1783161
   },
   "WI": {
@@ -1599,7 +1599,7 @@
    },
    "multi_source": 32034,
    "rows": 1538383,
-   "sha256": "0ff0e2f7912d184cdd30b33a34dfb4cce0e2951491bed7ed4334407d7deeac6a",
+   "sha256": "febe6e17e2b3ed789f59fb49621504bc3fea94c49292b2622e7dc44bc0a21ea3",
    "unique_keys": 1538383
   },
   "WV": {
@@ -1626,7 +1626,7 @@
    },
    "multi_source": 304487,
    "rows": 1251744,
-   "sha256": "4ad84ae19b2090c2db3b3b292fb3060e5bbcb7af15d86654585823760edaafec",
+   "sha256": "b596ca640fabc80785251b68c2d7a47463f27a06ff0fbdd05965d86cc279f5e1",
    "unique_keys": 1251744
   },
   "WY": {
@@ -1653,7 +1653,7 @@
    },
    "multi_source": 31625,
    "rows": 313204,
-   "sha256": "c878e21920e93993d69e3abec2957277dd768105406257f86aee2ed931b065b6",
+   "sha256": "4a86b54644da6486a7c08f85995da25bf1d91a1030b7206c025768391eb14ac4",
    "unique_keys": 313204
   }
  },
